@@ -133,7 +133,6 @@ Atualmente ha dados sensiveis em scripts (senha do certificado e credenciais de 
 - [ ] Adicionar testes automatizados de parser XML
 - [ ] Estruturar logs em arquivo e observabilidade
 
-## Licenca
 
-Defina a licenca do projeto (ex.: MIT) para distribuicao no GitHub.
+Para acesso ao codigo solicite via Email: Jeffersonlima@jeffersonlima.net.br
 
